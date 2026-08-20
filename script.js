@@ -1,0 +1,1 @@
+function make(){grid.innerHTML='';for(let i=0;i<5;i++){let h=Math.floor(Math.random()*360),s=55+Math.random()*25,l=55+Math.random()*20;let c=`hsl(${h},${s}%,${l}%)`;let d=document.createElement('div');d.className='color';d.style.background=c;d.textContent=c;d.onclick=()=>navigator.clipboard?.writeText(c);grid.appendChild(d)}}make();
